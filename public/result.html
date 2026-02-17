@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Career Assessment Result</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="result-body">
+
+  <div class="result-container">
+    <h1>Career Aptitude Result</h1>
+    <p class="subtitle">Based on your responses, here is your personalized analysis</p>
+
+    <div class="career-card">
+      <h2 id="primaryCareer"></h2>
+      <p id="confidenceText"></p>
+
+      <a id="ytLink" target="_blank">
+        <button class="yt-btn">▶ Explore This Career</button>
+      </a>
+    </div>
+
+    <h3>Your Aptitude Breakdown</h3>
+
+    <div class="bar-group">
+      <label>Analytical & Technical</label>
+      <div class="bar"><div id="analyticalBar"></div></div>
+
+      <label>Creative & Design</label>
+      <div class="bar"><div id="creativeBar"></div></div>
+
+      <label>Social & Helping</label>
+      <div class="bar"><div id="socialBar"></div></div>
+
+      <label>Business & Leadership</label>
+      <div class="bar"><div id="businessBar"></div></div>
+
+      <label>Research & Academic</label>
+      <div class="bar"><div id="researchBar"></div></div>
+
+      <label>Field & Practical</label>
+      <div class="bar"><div id="fieldBar"></div></div>
+    </div>
+
+    <button class="back-btn" onclick="window.location.href='index.html'">
+      ⬅ Take Test Again
+    </button>
+  </div>
+
+  <script>
+    const result = JSON.parse(localStorage.getItem("careerResult"));
+
+    if (!result) {
+      alert("No result found. Please take the test.");
+      window.location.href = "test.html";
+    }
+
+    document.getElementById("primaryCareer").innerText =
+"Recommended Career: " + result.career;
+
+    document.getElementById("confidenceText").innerText =
+      "Confidence Level: " + result.confidence;
+
+    document.getElementById("ytLink").href = result.youtubeLink;
+
+
+    const setBar = (id, value) => {
+      document.getElementById(id).style.width = value + "%";
+    };
+
+    setBar("analyticalBar", result.scores.analytical);
+    setBar("creativeBar", result.scores.creative);
+    setBar("socialBar", result.scores.social);
+    setBar("businessBar", result.scores.business);
+    setBar("researchBar", result.scores.research);
+    setBar("fieldBar", result.scores.field);
+  </script>
+
+</body>
+</html>

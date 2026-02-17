@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Software Engineer",
+    "domain": "technical",
+    "salary": "₹6L – ₹25L",
+    "roadmap": "Learn programming → DSA → Projects → Internship",
+    "youtube": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+  },
+
+  {
+    "name": "UI UX Designer",
+    "domain": "creative",
+    "salary": "₹4L – ₹18L",
+    "roadmap": "Learn Figma → Design Principles → Portfolio",
+    "youtube": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU"
+  },
+
+  {
+    "name": "Psychologist",
+    "domain": "social",
+    "salary": "₹3L – ₹12L",
+    "roadmap": "BA Psychology → Masters → Practice",
+    "youtube": "https://www.youtube.com/watch?v=vo4pMVb0R6M"
+  },
+
+  {
+    "name": "Business Analyst",
+    "domain": "business",
+    "salary": "₹5L – ₹20L",
+    "roadmap": "Excel → SQL → Business Tools → Internship",
+    "youtube": "https://www.youtube.com/watch?v=9p2m0E3Hn8k"
+  }
+]
